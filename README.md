@@ -2,22 +2,15 @@
 
 <h1 align="center">Orange</h1>
 
-<p align="center">Convert any file by dropping it on a wheel. A small menu bar app for your Mac.</p>
+<p align="center"><b>Convert files with a flick.</b></p>
+
+<p align="center">Drag a file, hold a key, drop it on the wheel.<br>It all stays on your Mac, offline.</p>
 
 <p align="center">
 <img src="images/wheel-convert.png" width="260" alt="Convert wheel">
 <img src="images/wheel-tools.png" width="260" alt="Tools wheel">
 <img src="images/wheel-actions.png" width="260" alt="Actions wheel">
 </p>
-
-Drag any file, hold a key, and drop it on a slice:
-
-- **Shift**: Convert (PNG to JPG, MOV to MP4, HEIC to JPG, PDF to images...)
-- **Command**: Tools (compress, trim, resize, rotate, remove background, read text...)
-- **Control**: Actions (AirDrop, copy path, move to a folder...)
-
-The result appears beside the original. Your original is never changed.
-Everything happens on your Mac. Your files are never uploaded anywhere.
 
 ## Install
 
@@ -30,7 +23,7 @@ You need a Mac with Apple silicon (M1 or later) and macOS 14 or later.
 curl -fsSL https://raw.githubusercontent.com/namansurve/orange/main/install.sh | bash
 ```
 
-3. A pink orange appears in your menu bar and a short hands-on tour opens.
+3. A small orange appears in your menu bar and a short hands-on tour opens.
    You try each key once on a practice picture, so you learn by doing it.
 
 Orange updates itself. You only do this once.

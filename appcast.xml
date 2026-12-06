@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Orange</title>
+    <item>
+      <title>Orange 2.0</title>
+      <description><![CDATA[First friends release: images, video, audio and PDFs built in; Documents, Speech to text and Upscaling as extras]]></description>
+      <pubDate>Sun, 06 Dec 2026 14:15:35 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/namansurve/orange/releases/download/v2.0/Orange-2.0.zip" type="application/octet-stream" sparkle:edSignature="hBf0yUVHoRsnnR3yFfjqw/cjYc4me2/l/rbSf/WrG80niOXdVlgqifk8X9HZKcfnIvICKaGhHHbIbRZ+MnXdDA==" length="80644404" />
+    </item>
+  </channel>
+</rss>
